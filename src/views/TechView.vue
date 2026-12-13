@@ -235,7 +235,7 @@ Node(K, V)getNode(Object key){
 <style scoped>
 main {
   padding: 20px;
-  background-color: lightgrey;
+  background-color: var(--color-bg);
   min-height: 100vh;
 }
 
@@ -245,21 +245,22 @@ main {
 }
 
 .article-card {
-  background-color: white;
+  background-color: var(--color-bg-elevated);
   padding: 30px;
   border-radius: 8px;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
   margin-bottom: 30px;
 }
 
 .article-card h2 {
   margin: 0 0 15px 0;
-  color: #2c3e50;
+  color: var(--color-text);
   font-size: 1.8em;
 }
 
 .date {
-  color: #666;
+  color: var(--color-text-muted);
   font-size: 0.9em;
   margin-bottom: 15px;
 }
@@ -272,15 +273,15 @@ main {
 }
 
 .tag {
-  background-color: #e0e0e0;
+  background-color: var(--color-accent-soft);
   padding: 4px 12px;
   border-radius: 16px;
   font-size: 0.9em;
-  color: #666;
+  color: var(--color-accent);
 }
 
 .content {
-  color: #2c3e50;
+  color: var(--color-text-muted);
   line-height: 1.6;
   margin-bottom: 20px;
 }
@@ -295,7 +296,7 @@ main {
 }
 
 .code-block {
-  background-color: #f8f8f8;
+  background-color: #080d18;
   padding: 15px;
   border-radius: 4px;
   overflow-x: auto;
@@ -329,19 +330,20 @@ main {
 .pagination-btn {
   padding: 8px 16px;
   border: none;
-  background-color: #2c3e50;
-  color: white;
+  background-color: var(--color-accent);
+  color: var(--color-bg);
   border-radius: 4px;
   cursor: pointer;
 }
 
 .pagination-btn:disabled {
-  background-color: #cccccc;
+  background-color: var(--color-border);
+  color: var(--color-text-muted);
   cursor: not-allowed;
 }
 
 .page-info {
-  color: #666;
+  color: var(--color-text-muted);
 }
 
 :deep(table) {
@@ -352,12 +354,12 @@ main {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   border-radius: 8px;
   overflow: hidden;
-  background-color: white;
+  background-color: var(--color-surface);
 }
 
 :deep(th) {
-  background-color: #2c3e50;
-  color: white;
+  background-color: var(--color-accent);
+  color: var(--color-bg);
   font-weight: 600;
   padding: 12px 15px;
   text-transform: uppercase;
@@ -368,16 +370,16 @@ main {
 :deep(td) {
   padding: 12px 15px;
   border-bottom: 1px solid #e0e0e0;
-  color: #333;
+  color: var(--color-text-muted);
   line-height: 1.4;
 }
 
 :deep(tr:nth-child(even)) {
-  background-color: #f8f9fa;
+  background-color: var(--color-bg-elevated);
 }
 
 :deep(tr:hover) {
-  background-color: #f1f4f7;
+  background-color: var(--color-surface-hover);
   transition: background-color 0.2s ease;
 }
 

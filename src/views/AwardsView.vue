@@ -25,7 +25,13 @@
 <style scoped>
   main { 
     text-align: center;
-    background-color: lightgrey;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    padding: 20px;
+  }
+
+  a {
+    color: var(--color-accent);
   }
 </style>
     

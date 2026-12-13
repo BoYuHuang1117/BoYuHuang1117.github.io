@@ -36,14 +36,14 @@ export default defineComponent({
       {
         key: 'Backend Software Engineering',
         icons: ['fa-solid fa-laptop', 'fa-solid fa-database', 'fa-solid fa-server'],
-        items: ['Programming languages: Python, C, C++, Java', 'Databases: MySQL', 'Deployment: Github, Docker',
-           'Operate System: Ubuntu', 'Frontend tech: Vue 3, NodeJS', 'Cloud services: AWS'
+        items: ['AI tools: Claude code, Copilot, Jev', 'Cloud services: AWS, Glue job, S3', 'Programming languages: Python, C, C++, Java', 'Databases: MySQL, Reddis', 'Deployment: Github, Docker',
+           'Operate System: Ubuntu, Windows', 'Frontend tech: Vue 3, NodeJS'
         ],
       },
       {
         key: 'Natural Language Processing and LLM',
         icons: ['fa-solid fa-language'],
-        items: ['Experience: Bert, Transfer Learning', 'Models built: LSTM, Recurrent Neural Network (RNN)'],
+        items: ['LLM Tech: RAG, Skills, Agentic workflow', 'Experience: Bert, Transfer Learning', 'Models built: LSTM, Recurrent Neural Network (RNN)'],
       }
     ]);
 
