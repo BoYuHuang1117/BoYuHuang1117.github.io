@@ -6,7 +6,7 @@
 sudo apt install curl
 ```
 
-``` (install Node.js 24)
+``` (install Node.js 24.24.0)
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 nvm install 24
 ```
