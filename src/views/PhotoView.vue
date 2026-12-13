@@ -307,7 +307,7 @@
   main {
     text-align: left;
     padding: 20px;
-    background-color: lightgrey;
+    background-color: var(--color-bg);
   }
   ul {
     list-style-type: none;
@@ -317,7 +317,8 @@
 
   li {
     margin-bottom: 10px;
-    background-color: #f0f0f0;
+    background-color: var(--color-surface);
+    color: var(--color-text);
     padding: 10px;
     border-radius: 5px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -329,47 +330,49 @@
     gap: 10px;
     margin-bottom: 30px;
     padding: 10px;
-    background-color: white;
+    background-color: var(--color-bg-elevated);
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--color-border);
   }
 
   .year-btn {
     padding: 8px 16px;
     border: none;
     border-radius: 4px;
-    background-color: #e0e0e0;
+    background-color: var(--color-surface);
+    color: var(--color-text);
     cursor: pointer;
     font-size: 1.1em;
     transition: all 0.3s ease;
   }
 
   .year-btn.active {
-    background-color: #2c3e50;
-    color: white;
+    background-color: var(--color-accent);
+    color: var(--color-bg);
   }
 
   .year-btn:hover {
-    background-color: #2c3e50;
-    color: white;
+    background-color: var(--color-accent);
+    color: var(--color-bg);
   }
 
   .gallery-section {
     margin-bottom: 40px;
-    background-color: white;
+    background-color: var(--color-bg-elevated);
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-card);
   }
 
   .gallery-section h1 {
-    color: #2c3e50;
+    color: var(--color-text);
     margin-bottom: 15px;
     font-size: 1.8em;
   }
 
   .gallery-section p {
-    color: #666;
+    color: var(--color-text-muted);
     margin-bottom: 20px;
   }
 

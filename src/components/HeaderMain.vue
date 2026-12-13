@@ -13,9 +13,15 @@ export default {
 <style scoped>
 header {
   text-align: center;
-  font-style: oblique;
-  background-color: blue;
-  color: #fff;
-  padding: 8px;
+  background: var(--color-bg-elevated);
+  color: var(--color-text);
+  padding: 24px 20px 18px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.45rem, 3vw, 2.2rem);
+  letter-spacing: -0.02em;
 }
 </style>

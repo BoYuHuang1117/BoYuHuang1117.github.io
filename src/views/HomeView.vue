@@ -17,6 +17,6 @@ export default {
 <style scoped>
   main {
     padding: 20px;
-    background-color: lightgrey;
+    background-color: var(--color-bg);
   }
 </style>
