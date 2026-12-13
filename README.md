@@ -6,9 +6,9 @@
 sudo apt install curl
 ```
 
-``` (install node version 20.12.2)
+``` (install Node.js 24)
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
-nvm install 20
+nvm install 24
 ```
 
 ## Project setup
