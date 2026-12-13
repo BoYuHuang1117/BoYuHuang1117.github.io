@@ -13,14 +13,22 @@
 
         <div v-if="currentCategory === 'games'" class="category-section">
             <section class="project-section">
-                <h1>Tetris game play with mouse 
-                    <a href="https://github.com/BoYuHuang1117/Tetris-game" target="_blank" rel="noopener noreferrer">Link</a>
+                <h1>Mouse-controlled Tetris
+                    <a href="https://github.com/BoYuHuang1117/Tetris-game" target="_blank" rel="noopener noreferrer">GitHub repository</a>
                 </h1>
                 <div class="project-details">
-                    <ul>
-                        <li>Adjustable window size</li>
-                        <li>Play with cursor</li>
-                    </ul>
+                    <section class="story-block">
+                        <h2>Why</h2>
+                        <p>Classic Tetris is familiar, but controlling it with a cursor creates a different interaction challenge. This project explores whether a familiar game can be made approachable through direct mouse input while preserving responsive game behavior.</p>
+                    </section>
+                    <section class="story-block">
+                        <h2>What</h2>
+                        <p>A Tetris game with an adjustable window size and cursor-based play. The GIF demonstrates the interaction and visual behavior without requiring visitors to run the repository.</p>
+                    </section>
+                    <section class="story-block">
+                        <h2>How</h2>
+                        <p>The game translates pointer input into Tetris actions while maintaining the expected movement and gameplay loop. The application provides a resizable game window so the interaction remains usable across different screen sizes.</p>
+                    </section>
                     <ImageEnlarge src="images/tetris.gif" pos="center"></ImageEnlarge>
                 </div>
             </section>
@@ -28,14 +36,22 @@
 
         <div v-if="currentCategory === 'ai'" class="category-section">
             <section class="project-section">
-                <h1>Mandarin version of Amazon "Alexa" (雅婷姊)
-                    <a href="https://github.com/BoYuHuang1117/Audio-Keyword-Spotting-in-Chinese" target="_blank" rel="noopener noreferrer">Link</a>
+                <h1>Mandarin keyword spotting: “Yating Jie” (雅婷姊)
+                    <a href="https://github.com/BoYuHuang1117/Audio-Keyword-Spotting-in-Chinese" target="_blank" rel="noopener noreferrer">GitHub repository</a>
                 </h1>
                 <div class="project-details">
-                    <ul>
-                        <li>In data preprocessing folder, voice processing includes adding background noise and generate mel frequency cepstrum (MFCC)</li>
-                        <li>In main training folder (./code), it demonstrates the loss vs. epoch graph, sample test case and model hyper-parameters summary</li>
-                    </ul>
+                    <section class="story-block">
+                        <h2>Why</h2>
+                        <p>Voice assistants are useful only when they can reliably recognize a wake word in real-world conditions. A keyword spotting system must distinguish a short spoken phrase from noise, background speech, and variations in pronunciation without requiring a large, always-on speech recognition pipeline.</p>
+                    </section>
+                    <section class="story-block">
+                        <h2>What</h2>
+                        <p>An end-to-end Mandarin keyword spotting prototype that processes raw audio, adds background noise during preprocessing, trains a neural network to classify whether the wake phrase is present, visualizes training loss and sample predictions, and provides a terminal interface for testing the keyword.</p>
+                    </section>
+                    <section class="story-block">
+                        <h2>How</h2>
+                        <p>The project uses Python audio preprocessing and a neural network trained on mel-frequency cepstrum coefficient (MFCC) features. Audio is augmented with background noise to expose the model to less-controlled recording conditions. Training output includes loss-versus-epoch information, model parameters, and sample test cases, while a simple terminal UI lets a user provide audio and interact with the trained model.</p>
+                    </section>
                     
                     <ImageEnlarge src="images/loss-vs-epoch.png" pos="center"></ImageEnlarge>
                     <ImageEnlarge src="images/sample-audio.png" width=400 height=500 pos="center"></ImageEnlarge>
@@ -57,13 +73,24 @@
         <div v-if="currentCategory === 'systems'" class="category-section">
             <section class="project-section">
                 <h1>Modified v6 file system
-                    <a href="https://github.com/BoYuHuang1117/V6-File-System" target="_blank" rel="noopener noreferrer">Link</a>
+                    <a href="https://github.com/BoYuHuang1117/V6-File-System" target="_blank" rel="noopener noreferrer">GitHub repository</a>
                 </h1>
                 <div class="project-details">
-                    <p>Serve as a file system that accepts Unix-like command</p>
+                    <section class="story-block">
+                        <h2>Why</h2>
+                        <p>Understanding a file system requires seeing how directories, inode-like metadata, file data, and command-level operations fit together. A conventional file system is difficult to inspect because most of those details are hidden by the operating system.</p>
+                    </section>
+                    <section class="story-block">
+                        <h2>What</h2>
+                        <p>A command-driven v6 file system implementation that can initialize and select a file-system image, copy files into and out of it, remove files, create directories, change directories, list directory contents, and exit the program.</p>
+                    </section>
+                    <section class="story-block">
+                        <h2>How</h2>
+                        <p>The project models a v6-style file system and exposes Unix-like operations through a terminal interface. It uses a file-system image with configurable block and inode counts, then maps commands such as <code>cpin</code>, <code>cpout</code>, <code>rm</code>, <code>mkdir</code>, <code>cd</code>, and <code>ls</code> to the underlying storage operations.</p>
+                    </section>
                     <h2>Capabilities</h2>
                     <ul>
-                        <li>Initalization v6 file system: initfs (filename) (# of block) (# of i-nodes)</li>
+                        <li>Initialization v6 file system: initfs (filename) (# of block) (# of i-nodes)</li>
                         <li>Choose the v6 file system: v6Name (filename)</li>
                         <li>Copy external file into v6 file system: cpin (externalfile) (v6-file)</li>
                         <li>Copy file in v6 file system out to external file: cpout (v6-file) (externalfile)</li>
@@ -107,7 +134,7 @@ export default defineComponent({
 <style scoped>
 main { 
     text-align: left;
-    background-color: lightgrey;
+    background-color: var(--color-bg);
     padding: 20px;
 }
 
@@ -117,54 +144,68 @@ main {
     gap: 10px;
     margin-bottom: 30px;
     padding: 10px;
-    background-color: white;
+    background-color: var(--color-bg-elevated);
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--color-border);
 }
 
 .category-btn {
     padding: 8px 16px;
     border: none;
     border-radius: 4px;
-    background-color: #e0e0e0;
+    background-color: var(--color-surface);
+    color: var(--color-text);
     cursor: pointer;
     font-size: 1.1em;
     transition: all 0.3s ease;
 }
 
 .category-btn.active {
-    background-color: #2c3e50;
-    color: white;
+    background-color: var(--color-accent);
+    color: var(--color-bg);
 }
 
 .category-btn:hover {
-    background-color: #2c3e50;
-    color: white;
+    background-color: var(--color-accent);
+    color: var(--color-bg);
 }
 
 .project-section {
-    background-color: white;
+    background-color: var(--color-bg-elevated);
     padding: 30px;
     border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-card);
     margin-bottom: 30px;
 }
 
 .project-section h1 {
-    color: #2c3e50;
+    color: var(--color-text);
     font-size: 1.8em;
     margin-bottom: 20px;
     text-align: center;
 }
 
 .project-section h2 {
-    color: #2c3e50;
+    color: var(--color-text);
     font-size: 1.4em;
     margin: 20px 0 15px 0;
 }
 
 .project-details {
     padding: 20px;
+}
+
+.story-block {
+    margin-bottom: 22px;
+    padding: 18px 20px;
+    background: var(--color-surface);
+    border-left: 3px solid var(--color-accent);
+    border-radius: 6px;
+}
+
+.story-block h2 {
+    margin-top: 0;
 }
 
 .project-details ul {
@@ -175,20 +216,24 @@ main {
 
 .project-details li {
     margin-bottom: 10px;
-    color: #444;
+    color: var(--color-text-muted);
     line-height: 1.5;
 }
 
 .project-details p {
-    color: #444;
+    color: var(--color-text-muted);
     line-height: 1.6;
     margin-bottom: 15px;
 }
 
 a {
-    color: #42b983;
+    color: var(--color-accent);
     text-decoration: none;
     margin-left: 10px;
+}
+
+code {
+    color: var(--color-accent);
 }
 
 a:hover {

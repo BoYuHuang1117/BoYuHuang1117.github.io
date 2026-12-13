@@ -13,10 +13,14 @@
   <style scoped>
   footer {
     text-align: center;
-    font-style: oblique;
-    background-color: green;
-    color: #fff;
-    padding: 10px;
+    background: var(--color-bg-elevated);
+    color: var(--color-text-muted);
+    padding: 18px;
+    border-top: 1px solid var(--color-border);
+  }
+
+  p {
+    margin: 0;
   }
   </style>
   
